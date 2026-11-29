@@ -1,6 +1,24 @@
 [
   {
     "game": "korea_lotto_645",
+    "drawNo": 1252,
+    "date": "2026-11-28",
+    "numbers": [
+      9,
+      19,
+      23,
+      28,
+      33,
+      44
+    ],
+    "bonus": 43,
+    "totalSales": 118670143000,
+    "firstPrizeAmount": 1759099758,
+    "firstPrizeWinners": 16,
+    "firstPrizeTotal": 28145596128
+  },
+  {
+    "game": "korea_lotto_645",
     "drawNo": 1251,
     "date": "2026-11-21",
     "numbers": [
